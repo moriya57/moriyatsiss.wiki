@@ -17,7 +17,7 @@
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
-<li><strong><a id="CharaData-Accessory">キャラクターのアクセサリーの情報</a></strong></li>
+<li><strong><a id="CharaData-Accessory">キャラクターのアクセサリー情報</a></strong></li>
 キャラクターの体や頭のジョイント各階層にある　a_n_***　に子付けして、色と柄と位置を変更できるようにしたデータ。<br>
 着ける位置で種類分けし、頭、髪、顔、首、胴、腰、腕、手、脚に分かれています。<br>
 制作期間とデータサイズはモデル次第ですが基本は１～２日以内。ポリゴン数は4000以内。シンプルな指輪なら半日で、エフェクト付きなら3日以上等。<br>
@@ -27,3 +27,4 @@
 
 ***
 
+<li><strong><a id="CharaData-Shader">キャラクターのシェーダー情報</a></strong></li>
