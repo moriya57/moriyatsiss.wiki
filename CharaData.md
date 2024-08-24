@@ -1,7 +1,7 @@
 <li><strong>キャラクターデータについて</strong></li>
 <p>
 主なファイル形式はモデルで .fbx。テクスチャは .pngです。<br>
-キャラクターを構成するデータを大別すると
+キャラクターを構成するデータを種類別すると
 <a href="#CharaData-Head">頭</a>、
 <a href="#CharaData-Body">体</a>、
 <a href="#CharaData-Hair">髪</a>、
@@ -28,3 +28,46 @@
 ***
 
 <li><strong><a id="CharaData-Shader">キャラクターのシェーダー情報</a></strong></li>
+種類毎に使用するシェーダーは決まっています。
+<a href="#CharaData-Head">頭</a>、
+<a href="#CharaData-Body">体</a>、
+<a href="#CharaData-Hair">髪</a>、
+<a href="#CharaData-Cloth">衣装</a>、
+<a href="#CharaData-Accessory">アクセサリー</a>
+<table>
+  <caption>
+   キャラデータ種類毎のシェーダー
+  </caption>
+  <thead>
+    <tr>
+      <th scope="col">種類</th>
+      <th scope="col">通常</th>
+      <th scope="col">透明</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">頭</th>
+      <td>lif_skin_head</td>
+      <td>---</td>
+    </tr>
+    <tr>
+      <th scope="row">体</th>
+      <td>lif_skin_body</td>
+      <td>---</td>
+    </tr>
+    <tr>
+      <th scope="row">髪</th>
+      <td>lif_hair_main</td>
+      <td>---</td>
+    </tr>
+    <tr>
+      <th scope="row">衣装</th>
+      <td>lif_cloth_main</td>
+      <td>lif_cloth_main_alpha</td>
+    </tr>
+    <tr>
+      <th scope="row">アクセサリ</th>
+      <td>lif_acs_main</td>
+      <td>lif_acs_main_alpha</td>
+    </tr>
