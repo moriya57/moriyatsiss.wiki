@@ -3,6 +3,6 @@
  <ul>
   <li><a href="https://github.com/moriya57/moriyatsiss/wiki/">データについて</a></li>
   <li><a href="https://github.com/moriya57/moriyatsiss/wiki/">制作手順</a></li>
-  <li>注意点</li>
+  <li><a href="https://github.com/moriya57/moriyatsiss/wiki/">注意点</a></li>
  </ul>
 </ul>
