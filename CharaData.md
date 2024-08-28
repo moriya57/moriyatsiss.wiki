@@ -168,5 +168,6 @@
 <li><strong><a id="#CharaData-ShaderWord">シェーダー名詞</a>について ~よく使われるシェーダーの機能の名称と単語~ </strong></li>
 
 <li>
-flipbook
+flip book       UV  　テクスチャを分割してアニメーション等に用いる
+vertex color    Color 頂点カラーを取得
 </li>
